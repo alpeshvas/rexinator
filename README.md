@@ -11,6 +11,8 @@ session a project is running in, or start it. The Rex counterpart of
   show it, start it, start another session, or open `init.lua`. With an argument that
   uniquely names a project it skips the list and opens it directly.
 
+<img src="metadata/projects.png" alt="Rex Projects in Raycast: running projects on top with their session ids, the rest listed as not running" width="743">
+
 Raycast text arguments have no autocomplete, so suggestions come from the list: when
 **Open Rex Project** gets a name that matches nothing or several projects, it opens
 **Rex Projects** pre-filtered with what you typed instead of failing.
