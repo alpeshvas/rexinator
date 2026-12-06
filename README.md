@@ -4,6 +4,8 @@ A Raycast extension for jumping to projects in [Rex](https://superlogical.com/re
 session a project is running in, or start it. The Rex counterpart of
 [cmuxinator](https://github.com/alpeshvas/cmuxinator)'s Raycast extension.
 
+<img src="metadata/demo.gif" alt="Typing rex in Raycast, opening Rex Projects, picking a running project" width="760">
+
 - **Open Rex Project** `<project>` – shows the Rex session running the project, or starts it.
   Give this command the alias `rex` in Raycast so `rex dex` does what you expect. Unique
   prefixes work, and `-`/`_` are interchangeable (`rex dex-play` → `dex_playground`).
